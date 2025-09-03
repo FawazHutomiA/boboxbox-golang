@@ -1,7 +1,7 @@
 package main
 
 import (
-	"example/config"
+	"bobobox/config"
 	"flag"
 	"fmt"
 	"log"

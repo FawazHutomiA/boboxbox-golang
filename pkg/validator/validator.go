@@ -1,10 +1,10 @@
 package validator
 
 import (
+	"bobobox/pkg/response"
 	"bytes"
 	"encoding/json"
 	"errors"
-	"example/pkg/response"
 	"fmt"
 	"io"
 	"mime/multipart"

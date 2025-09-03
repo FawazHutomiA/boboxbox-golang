@@ -1,10 +1,10 @@
 package main
 
 import (
-	"example/config"
-	"example/internal/router"
-	"example/pkg/app"
-	"example/pkg/log"
+	"bobobox/config"
+	"bobobox/internal/router"
+	"bobobox/pkg/app"
+	"bobobox/pkg/log"
 )
 
 func main() {

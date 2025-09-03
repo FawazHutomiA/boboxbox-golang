@@ -1,7 +1,7 @@
 package sqlx
 
 import (
-	"example/pkg/helper"
+	"bobobox/pkg/helper"
 	"fmt"
 
 	"github.com/jmoiron/sqlx"

@@ -1,8 +1,8 @@
 package router
 
 import (
-	"example/pkg/app"
-	"example/pkg/log"
+	"bobobox/pkg/app"
+	"bobobox/pkg/log"
 
 	"net/http"
 

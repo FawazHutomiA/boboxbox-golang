@@ -1,11 +1,11 @@
 package middleware
 
 import (
+	"bobobox/pkg/exception"
+	jwtValidate "bobobox/pkg/jwt"
+	"bobobox/pkg/response"
 	"context"
 	"encoding/json"
-	"example/pkg/exception"
-	jwtValidate "example/pkg/jwt"
-	"example/pkg/response"
 	"net/http"
 	"strings"
 )

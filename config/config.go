@@ -1,8 +1,8 @@
 package config
 
 import (
-	"example/pkg/helper"
-	"example/pkg/log"
+	"bobobox/pkg/helper"
+	"bobobox/pkg/log"
 	"fmt"
 
 	"github.com/jmoiron/sqlx"

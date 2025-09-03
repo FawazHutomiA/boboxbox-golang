@@ -1,7 +1,7 @@
 package app
 
 import (
-	"example/pkg/log"
+	"bobobox/pkg/log"
 
 	"github.com/jmoiron/sqlx"
 )
